@@ -1,14 +1,79 @@
-# 💫 About Me:
-<br><br> 🌟 Welcome to My GitHub!  <br><br>Hi there! I'm passionate about building innovative projects and expanding my skills in *Machine Learning* and *Full-Stack Development*. Here's a bit more about me:  <br><br> 🔭 What I’m Working On  <br>- 🌟 Machine Learning Projects: Exploring real-world applications to solve problems using AI and data-driven insights.  <br>- 🌐 Full-Stack Development: Creating dynamic and user-friendly web and mobile applications.  <br><br> 👯 What I’m Looking For  <br>- 🤝 Collaboration Opportunities: Excited to team up on projects that can strengthen my portfolio and showcase my skills.  <br>- 🚀 Industry Experience: Seeking internships or freelance opportunities to gain real-world exposure and build meaningful connections.  <br><br> 🌱 What I’m Learning  <br>- 🤖 Machine Learning: From basics to advanced concepts for practical applications.  <br>- 📱 Mobile App Development: Building sleek and functional apps with modern technologies.  <br>- 🎨 UI/UX Design: Crafting user-friendly and visually appealing designs.  <br>- ✨ Graphic Design: Enhancing creativity and visual communication skills.  <br><br> 💬 Ask Me About  <br>- 🛠️ The latest technology trends in AI, development, and design.  <br>- 📂 Exciting projects I'm working on or planning to collaborate on.  <br><br> 🌟 Fun Fact  <br>I’m always eager to learn and share knowledge while making technology both accessible and fun!  <br><br>---<br><br>Feel free to reach out, collaborate, or just say hi! 😊  <br><br>
+<h1 align="center">Hi, I'm Vishal S 👋</h1>
 
+<p align="center">
+  <strong>Final-Year Integrated M.Tech Student | AI/ML & Software Engineering | Agentic AI</strong>
+</p>
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vishalsprofile) 
+<p align="center">
+  Building intelligent applications that solve real-world problems.
+</p>
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Ruby](https://img.shields.io/badge/ruby-%23CC342D.svg?style=for-the-badge&logo=ruby&logoColor=white) ![R](https://img.shields.io/badge/r-%23276DC3.svg?style=for-the-badge&logo=r&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Perl](https://img.shields.io/badge/perl-%2339457E.svg?style=for-the-badge&logo=perl&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Apache Spark](https://img.shields.io/badge/Apache%20Spark-FDEE21?style=for-the-badge&logo=apachespark&logoColor=black) ![Apache Hadoop](https://img.shields.io/badge/Apache%20Hadoop-66CCFF?style=for-the-badge&logo=apachehadoop&logoColor=black) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Chart.js](https://img.shields.io/badge/chart.js-F5788D.svg?style=for-the-badge&logo=chart.js&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white) ![Three js](https://img.shields.io/badge/threejs-black?style=for-the-badge&logo=three.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=for-the-badge&logo=WordPress&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF.svg?style=for-the-badge&logo=Adobe%20Premiere%20Pro&logoColor=white) ![Adobe Lightroom](https://img.shields.io/badge/Adobe%20Lightroom-31A8FF.svg?style=for-the-badge&logo=Adobe%20Lightroom&logoColor=white) ![Adobe Creative Cloud](https://img.shields.io/badge/Adobe%20Creative%20Cloud-DA1F26.svg?style=for-the-badge&logo=Adobe%20Creative%20Cloud&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Cisco](https://img.shields.io/badge/cisco-%23049fd9.svg?style=for-the-badge&logo=cisco&logoColor=black) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white) ![Unity](https://img.shields.io/badge/unity-%23000000.svg?style=for-the-badge&logo=unity&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=VishalCreations-12&theme=default&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<p align="center">
+  <a href="https://www.linkedin.com/in/vishalsprofile/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+  <a href="https://github.com/VishalCreations-12?tab=repositories"><img alt="Projects" src="https://img.shields.io/badge/Explore_My_Projects-181717?style=for-the-badge&logo=github&logoColor=white"></a>
+</p>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=VishalCreations-12&icon=1&color=1)](https://visitcount.itsvg.in)
+
+## 💫 About Me
+
+I'm pursuing an Integrated M.Tech in Software Engineering at VIT Chennai (2022–2027). I enjoy building AI-powered applications, exploring agentic systems, and turning ideas into practical software solutions.
+
+- 🏅 Contributed to a published Indian patent application for **CogniBoard**, a smart IoT-based interactive board.
+- 🔭 Building projects involving LLMs, adaptive RAG, AI agents and full-stack software development.
+- 🌱 Exploring intelligent retrieval, agent orchestration, scalable backend systems and AI evaluation.
+- 🎓 Oracle Certified AI Foundations Associate.
+- 💼 Open to full-time and internship opportunities in **AI/ML Engineering and Software Development**.
+- 🤝 Always interested in collaborating on meaningful technology projects.
+
+## 🏆 Patent & Innovation
+
+**CogniBoard — A System for Capturing Handwritten Content on a Board and a Method Thereof**
+
+- **Indian Patent Application No.:** 202641091219
+- **Published:** 31 July 2026 | **Applicant:** VIT Chennai
+- Designed to digitize handwritten classroom board content using IoT, embedded systems, OCR and cloud integration. My contribution focused on embedded C++ and device-to-cloud communication.
+
+## 🚀 Selected Projects
+
+| Project | Overview |
+| --- | --- |
+| **GRIEVANCE-AI 2.0** | A multi-agent civic grievance platform combining NLP, image classification, duplicate detection and tamper-evident tracking. |
+| **[Adaptive Confidence-Aware Multi-Agent RAG](https://github.com/VishalCreations-12/Adaptive-Confidence-Aware-Multi-Agent-RAG)** | Research-oriented RAG framework with adaptive retrieval selection, evidence judging and confidence scoring. |
+| **[Medical AI Assistant](https://github.com/VishalCreations-12/Medical-AI-Assistant)** | Healthcare inventory and procurement SaaS with low-stock predictions, analytics and REST APIs. |
+| **LLM-Powered AI Voice Agent** | Context-aware conversational backend with LangChain, FAISS and FastAPI; approximately 30% reduction in response time through asynchronous processing. |
+| **APT Threat Detection & Alert System** | ML-based cybersecurity anomaly detection using Python, PySpark and SQL data pipelines. |
+| **CogniBoard** | Patent-linked IoT system for classroom content capture, OCR and automated PDF generation. |
+
+## 💻 Tech Stack
+
+### Programming Languages
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge)
+
+### AI, Machine Learning & Data
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white) ![TensorFlow Lite](https://img.shields.io/badge/TensorFlow_Lite-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white) ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white) ![OpenAI API](https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge&logo=openai&logoColor=white) ![FAISS](https://img.shields.io/badge/FAISS-007ACC?style=for-the-badge) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white) ![Apache Spark](https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
+
+### Full-Stack & Backend
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white) ![REST APIs](https://img.shields.io/badge/REST_APIs-2563EB?style=for-the-badge)
+
+### Databases & Developer Tools
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+
+## 📜 Certifications
+
+- Oracle Cloud Infrastructure (OCI) 2025 Certified AI Foundations Associate — Oracle University
+- Agile Scrum Practices — Infosys Springboard
+- Python and NumPy — LearnTube.ai
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=VishalCreations-12&show_icons=true&theme=github_dark" height="165">
+  <img alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VishalCreations-12&theme=github_dark&layout=compact" height="165">
+</p>
+
+---
+
+<p align="center">
+  Let's connect, collaborate and build something meaningful. 🚀
+</p>

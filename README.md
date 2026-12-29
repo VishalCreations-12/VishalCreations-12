@@ -34,7 +34,7 @@ I'm pursuing an Integrated M.Tech in Software Engineering at VIT Chennai (2022�
 - **Published:** 31 July 2026 | **Applicant:** VIT Chennai
 - Designed to digitize handwritten classroom board content using IoT, embedded systems, OCR and cloud integration. My contribution focused on embedded C++ and device-to-cloud communication.
 
-## 🚀 Selected Projects
+## 🚀 Projects
 
 | Project | Overview |
 | --- | --- |
@@ -65,14 +65,6 @@ I'm pursuing an Integrated M.Tech in Software Engineering at VIT Chennai (2022�
 - Agile Scrum Practices — Infosys Springboard
 - Python and NumPy — LearnTube.ai
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=VishalCreations-12&show_icons=true&theme=github_dark" height="165">
-  <img alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VishalCreations-12&theme=github_dark&layout=compact" height="165">
-</p>
-
----
 
 <p align="center">
   Let's connect, collaborate and build something meaningful. 🚀
